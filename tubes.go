@@ -90,3 +90,5 @@ func listHarga(a string) {
 	fmt.Println("     - Kerupuk pedas      ")
 	fmt.Println("     - Kerupuk kulit      ")
 }
+
+// ini adallah komentar tambahan untuk tugas git
